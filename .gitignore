@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright-mcp/
+*.egg-info/
+dist/
+build/
+.claude/
+.kanban/
+*.png
